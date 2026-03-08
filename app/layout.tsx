@@ -17,6 +17,11 @@ const castoro = Castoro_Titling({
 export const metadata: Metadata = {
   title: "The Goddess Of Nails",
   description: "Professional nail care",
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
+  },
 }
 
 export default function RootLayout({

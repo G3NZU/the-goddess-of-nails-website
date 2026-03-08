@@ -39,7 +39,7 @@ export default function Header({ language, onLanguageChange }: HeaderProps) {
               className="h-10 md:h-10 w-auto"
             />
           </a>
-          <ul className="flex gap-12 text-sm tracking-wide">
+          <ul className="flex gap-10 text-sm tracking-wide">
             <li><a href="#services" className="text-gray-700 hover:text-amber-800 transition">{t.services}</a></li>
             <li><a href="#gallery" className="text-gray-700 hover:text-amber-800 transition">{t.gallery}</a></li>
             <li><a href="#contact" className="text-gray-700 hover:text-amber-800 transition">{t.contact}</a></li>
