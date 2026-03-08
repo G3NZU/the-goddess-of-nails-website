@@ -22,7 +22,7 @@ const servicesByLanguage: Record<Language, ServiceItem[]> = {
       details: [
         { name: "With polish", price: "60 EUR" },
         { name: "Without polish", price: "50 EUR" },
-        { name: "Japanese manicure", price: "55 EUR" },
+        { name: "Natural glass nails treatment", price: "55 EUR" },
       ],
     },
     {
@@ -73,7 +73,7 @@ const servicesByLanguage: Record<Language, ServiceItem[]> = {
       details: [
         { name: "Con esmaltado", price: "60 EUR" },
         { name: "Sin esmaltado", price: "50 EUR" },
-        { name: "Manicura japonesa", price: "55 EUR" },
+        { name: "Tratamiento de uñas de vidrio natural", price: "55 EUR" },
       ],
     },
     {
