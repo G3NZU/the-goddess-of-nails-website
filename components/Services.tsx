@@ -18,17 +18,18 @@ const servicesByLanguage: Record<Language, ServiceItem[]> = {
       title: "Manicure",
       description: "More than just nails—this is self-care. Sit back and relax while we shape, buff, and beautify your hands for a flawless, feel-good finish.",
       expandedDescription: "Russian manicure • Cleansing • Hydration • Massage • Semi-permanent gel or premium polish",
-      image: "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&h=400&fit=crop",
+      image: "/nails_imgs/Nails_one-off.jpeg",
       details: [
         { name: "With polish", price: "60 EUR" },
         { name: "Without polish", price: "50 EUR" },
+        { name: "Japanese manicure", price: "55 EUR" },
       ],
     },
     {
       title: "Pedicure",
       description: "Because polished toes are always in season. My pedicures deliver clean lines, beautiful color, and that just-pampered glow.",
       expandedDescription: "Hygiene • Callus removal • Cuticles • Hydration • Massage • Semi-permanent or classic polish",
-      image: "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&h=400&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.6",
+      image: "/Pedicure_web.jpeg",
       details: [
         { name: "With polish", price: "65 EUR" },
         { name: "Without polish", price: "55 EUR" },
@@ -38,13 +39,13 @@ const servicesByLanguage: Record<Language, ServiceItem[]> = {
       title: "Product Removal",
       description: "Remove gel, semi-permanent polish, or extensions from other salons with care and precision.",
       expandedDescription: "Gel • Semi-permanent polish • Extensions (only work done at other salons)",
-      image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500&h=400&fit=crop",
+      image: "/nails_imgs/Nails_before-after.jpeg",
       details: [{ name: "Removal", price: "20 EUR" }],
     },
     {
       title: "Extras",
       description: "Small details to personalize your service.",
-      image: "https://images.unsplash.com/photo-1587729927031-830c32f520da?w=500&h=400&fit=crop",
+      image: "/nails_imgs/Nails_mariposa.jpeg",
       details: [
         { name: "Reconstruction or extension (per nail)", price: "5 EUR" },
         { name: "Cat eye", price: "+10 EUR" },
@@ -55,7 +56,7 @@ const servicesByLanguage: Record<Language, ServiceItem[]> = {
     {
       title: "Extensions",
       description: "Choose the length that best suits your style.",
-      image: "https://images.unsplash.com/photo-1601244668565-afba8cbd2b51?w=500&h=400&fit=crop",
+      image: "/nails_imgs/Nails_rosa-chillon.jpeg",
       details: [
         { name: "Short", price: "80 EUR" },
         { name: "Medium", price: "90 EUR" },
@@ -68,17 +69,18 @@ const servicesByLanguage: Record<Language, ServiceItem[]> = {
       title: "Manicura",
       description: "Más que unas uñas, es autocuidado. Relájate mientras damos forma, pulimos y embellecemos tus manos para un acabado impecable.",
       expandedDescription: "Manicura rusa • Limpieza • Hidratación • Masaje • Gel semipermanente o esmalte premium",
-      image: "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&h=400&fit=crop",
+      image: "/nails_imgs/Nails_one-off.jpeg",
       details: [
         { name: "Con esmaltado", price: "60 EUR" },
         { name: "Sin esmaltado", price: "50 EUR" },
+        { name: "Manicura japonesa", price: "55 EUR" },
       ],
     },
     {
       title: "Pedicura",
       description: "Porque unos pies bien cuidados siempre están de temporada. Pedicura con líneas limpias, color bonito y ese acabado recién hecho.",
       expandedDescription: "Higiene • Durezas • Cutículas • Hidratación • Masaje • Esmaltado semipermanente o normal",
-      image: "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&h=400&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.6",
+      image: "/Pedicure_web.jpeg",
       details: [
         { name: "Con esmaltado", price: "65 EUR" },
         { name: "Sin esmaltado", price: "55 EUR" },
@@ -88,13 +90,13 @@ const servicesByLanguage: Record<Language, ServiceItem[]> = {
       title: "Retirada de Producto",
       description: "Retira gel, esmalte semipermanente o extensiones de otros salones con cuidado y precisión.",
       expandedDescription: "Gel • Esmalte semipermanente • Extensiones (solo trabajos de otros salones)",
-      image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500&h=400&fit=crop",
+      image: "/nails_imgs/Nails_before-after.jpeg",
       details: [{ name: "Retirada", price: "20 EUR" }],
     },
     {
       title: "Extras",
       description: "Pequeños detalles para personalizar tu servicio.",
-      image: "https://images.unsplash.com/photo-1587729927031-830c32f520da?w=500&h=400&fit=crop",
+      image: "/nails_imgs/Nails_mariposa.jpeg",
       details: [
         { name: "Reconstrucción o alargamiento (por una uña)", price: "5 EUR" },
         { name: "Ojo de gato", price: "+10 EUR" },
@@ -150,7 +152,7 @@ export default function Services({ language }: ServicesProps) {
 
   return (
     <section id="services" className="py-0 px-0" style={{ backgroundColor: "#C6B7A6" }}>
-      <div className="w-full py-8 px-4 mb-16" style={{ backgroundColor: "#EED9CE" }}>
+      <div className="w-full py-4 px-4 mb-16" style={{ backgroundColor: "#EED9CE" }}>
         <h2 className="text-4xl font-light text-center tracking-wide text-gray-800">{t.sectionTitle}</h2>
       </div>
       <div className="max-w-6xl mx-auto px-4 pb-16">

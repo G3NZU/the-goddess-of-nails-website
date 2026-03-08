@@ -34,7 +34,7 @@ export default function Contact({ language }: ContactProps) {
 
   return (
     <section id="contact" className="py-0 px-0" style={{ backgroundColor: "#E4C9BB" }}>
-      <div className="w-full py-8 px-4 mb-16" style={{ backgroundColor: "#EED9CE" }}>
+      <div className="w-full py-4 px-4 mb-16" style={{ backgroundColor: "#EED9CE" }}>
         <h2 className="text-4xl font-light text-center tracking-wide text-gray-800">{t.title}</h2>
       </div>
       <div className="max-w-6xl mx-auto px-4 pb-16">
@@ -46,7 +46,7 @@ export default function Contact({ language }: ContactProps) {
               height="100%"
               style={{ border: 0 }}
               loading="lazy"
-              src="https://www.google.com/maps?q=The%20Goddess%20of%20Nails%4036.5068673%2C-4.999137&output=embed"
+              src="https://maps.google.com/maps?q=The%20Goddess%20of%20Nails%20Benahavis%2036.5068673,-4.999137&z=17&output=embed"
             ></iframe>
           </div>
           

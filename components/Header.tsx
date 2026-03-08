@@ -31,12 +31,12 @@ export default function Header({ language, onLanguageChange }: HeaderProps) {
     <>
       {/* Navigation - Fixed at top */}
       <nav className="fixed top-0 left-0 right-0 z-50 shadow-md" style={{ backgroundColor: "#EED9CE" }}>
-        <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+        <div className="max-w-6xl mx-auto px-4 py-1 flex items-center justify-between">
           <a href="#home" className="flex items-center">
             <img
-              src="/logo.png"
+              src="/Temp_logo.png"
               alt="The Goddess Of Nails logo"
-              className="h-12 md:h-14 w-auto"
+              className="h-14 md:h-14 w-auto"
             />
           </a>
           <ul className="flex gap-12 text-sm tracking-wide">
@@ -84,7 +84,7 @@ export default function Header({ language, onLanguageChange }: HeaderProps) {
       <header 
         className="relative h-[60vh] bg-cover bg-center flex items-center justify-center pt-16"
         style={{
-          backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&h=800&fit=crop')`,
+          backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('/nails_imgs/Nails_mariposa.jpeg')`,
           backgroundAttachment: 'fixed'
         }}
       >

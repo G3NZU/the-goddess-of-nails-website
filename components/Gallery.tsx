@@ -5,16 +5,17 @@ import { useState, useEffect, useRef } from "react"
 type Language = "en" | "es"
 
 const galleryImages = [
-  "https://images.unsplash.com/photo-1610992015762-45dca7fa3a85?q=80&w=728&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  "https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  "https://images.unsplash.com/photo-1612887390768-fb02affea7a6?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  "https://images.unsplash.com/photo-1607779097040-26e80aa78e66?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  "https://images.unsplash.com/photo-1630843599725-32ead7671867?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  "https://images.unsplash.com/photo-1610992015836-7c249d75782d?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  "https://images.unsplash.com/photo-1587729927031-830c32f520da?q=80&w=776&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  "https://images.unsplash.com/photo-1601244668565-afba8cbd2b51?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  "https://images.unsplash.com/photo-1688583417770-ff6cc18071dc?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  "https://images.unsplash.com/photo-1584566006505-8923576e70d4?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "/nails_imgs/Nails_azules.jpeg",
+  "/nails_imgs/Nails_before-after.jpeg",
+  "/nails_imgs/Nails_boda.jpeg",
+  "/nails_imgs/Nails_flores.jpeg",
+  "/nails_imgs/Nails_leopardo.jpeg",
+  "/nails_imgs/Nails_mariposa.jpeg",
+  "/nails_imgs/Nails_marron.jpeg",
+  "/nails_imgs/Nails_one-off.jpeg",
+  "/nails_imgs/Nails_rosa-chillon.jpeg",
+  "/nails_imgs/Nails_rosa-line.jpeg",
+  "/nails_imgs/Nails_rosa.jpeg",
 ]
 
 type GalleryProps = {
@@ -115,7 +116,7 @@ export default function Gallery({ language }: GalleryProps) {
 
   return (
     <section id="gallery" className="py-0 px-0" style={{ backgroundColor: "#DBB4A0" }}>
-      <div className="w-full py-8 px-4 mb-16" style={{ backgroundColor: "#EED9CE" }}>
+      <div className="w-full py-4 px-4 mb-16" style={{ backgroundColor: "#EED9CE" }}>
         <h2 className="text-4xl font-light text-center tracking-wide text-gray-800">{t.title}</h2>
       </div>
       
