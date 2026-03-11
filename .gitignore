@@ -1,12 +1,37 @@
+# dependencies
 node_modules/
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# next.js build output
 .next/
 out/
+
+# production / generic build dirs
 build/
 dist/
-.env.local
-.env.*.local
+
+# local environment files (never commit secrets)
+.env*.local
+
+# vercel deployment metadata
+.vercel
+
+# typescript build info
+*.tsbuildinfo
+
+# debug logs
 *.log
+
+# OS artifacts
 .DS_Store
+Thumbs.db
+
+# SSL/TLS private keys and certificates
+*.pem
+
+# editors
 .idea/
 .vscode/*
 !.vscode/settings.json
