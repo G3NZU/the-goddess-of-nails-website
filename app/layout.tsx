@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { Adamina, Castoro_Titling } from "next/font/google"
+import { Analytics } from '@vercel/analytics/next'
 import "./globals.css"
 
 const adamina = Adamina({ 
@@ -31,7 +32,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${adamina.variable} ${castoro.variable}`}>{children}</body>
+      <body className={`${adamina.variable} ${castoro.variable}`}>
+        {children}
+        <Analytics />
+      </body>
     </html>
   )
 }
